@@ -1,2 +1,5 @@
-# Shrutika2707-
-My personal GitHub profile README
+# Hi, I'm Shrutika! 👋
+
+Aspiring Software Engineer | Computer Engineering Student
+
+Welcome to my GitHub profile! 💻
