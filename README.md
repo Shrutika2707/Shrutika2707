@@ -1,77 +1,60 @@
+
 <div align="center">
-  <img src="./github-banner.png" width="100%" alt="Shrutika Birkalwar">
+  <img src="./github-banner.png" width="100%" alt="Shrutika Birkalwar - Developer Banner">
 </div>
 
 <br>
 
-
 <div align="center">
 
-### Computer Engineering Student | Aspiring Software Developer
-
-*Build • Learn • Grow*
-
-[![GitHub followers](https://img.shields.io/github/followers/Shrutika2707?style=flat&label=Followers&color=B8A6C9)](https://github.com/Shrutika2707?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B8A6C9?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
+[![GitHub Followers](https://img.shields.io/github/followers/Shrutika2707?label=Followers&style=for-the-badge&color=B8A6C9)](https://github.com/Shrutika2707?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/Shrutika2707?label=Stars&style=for-the-badge&color=B8A6C9)](https://github.com/Shrutika2707?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B8A6C9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
 
 </div>
 
 ---
 
-<div align="center">
-
-<div align="center">
-
-[![GitHub followers](https://img.shields.io/github/followers/Shrutika2707?style=flat&label=Followers&color=B8A6C9)](https://github.com/Shrutika2707?tab=followers)
-
-[![GitHub stars](https://img.shields.io/github/stars/Shrutika2707?style=flat&label=Stars&color=B8A6C9)](https://github.com/Shrutika2707?tab=repositories)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B8A6C9?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
-
-</div>
-
----
-</div>
-
----
-
-## 👩‍💻 About Me
+## 👩🏻‍💻 About Me
 
 - 🎓 Computer Engineering student at PCCOE, Pune.
-- 🌐 Interested in Web Development and building useful applications.
+- 💻 Interested in software development and building practical applications.
 - 🐍 Exploring Python programming and its applications.
-- 💻 Practicing C++ and Data Structures & Algorithms.
-- 🧠 Passionate about logical thinking and problem-solving.
+- ⚡ Practicing C++ and Data Structures & Algorithms.
+- 🌐 Learning Full Stack Web Development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Learning by building projects and experimenting with new technologies.
+- 🚀 Enjoy solving problems, learning new technologies and turning ideas into projects.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+**Programming Languages**
 
-### Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-B8A6C9?style=for-the-badge&logo=python&logoColor=34313D)
+![C++](https://img.shields.io/badge/C++-B8A6C9?style=for-the-badge&logo=cplusplus&logoColor=34313D)
 
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E8DCEB?style=for-the-badge&logo=html5&logoColor=34313D)
+![CSS3](https://img.shields.io/badge/CSS3-E8DCEB?style=for-the-badge&logo=css3&logoColor=34313D)
+![JavaScript](https://img.shields.io/badge/JavaScript-E8DCEB?style=for-the-badge&logo=javascript&logoColor=34313D)
+![Flask](https://img.shields.io/badge/Flask-E8DCEB?style=for-the-badge&logo=flask&logoColor=34313D)
+![FastAPI](https://img.shields.io/badge/FastAPI-E8DCEB?style=for-the-badge&logo=fastapi&logoColor=34313D)
+
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-DED5E7?style=for-the-badge&logo=git&logoColor=34313D)
+![GitHub](https://img.shields.io/badge/GitHub-DED5E7?style=for-the-badge&logo=github&logoColor=34313D)
+![Streamlit](https://img.shields.io/badge/Streamlit-DED5E7?style=for-the-badge&logo=streamlit&logoColor=34313D)
+![OpenCV](https://img.shields.io/badge/OpenCV-DED5E7?style=for-the-badge&logo=opencv&logoColor=34313D)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🌱 CarbonLens
-A carbon-footprint-focused project involving data analysis and visualization.
+A project focused on carbon footprint analysis and data visualization.
 
 ### 🏢 ProcureEase 2.0
 A project focused on improving procurement-related workflows.
@@ -80,7 +63,7 @@ A project focused on improving procurement-related workflows.
 A project focused on understanding daily time usage and helping users track how they spend their time.
 
 ### 💜 She_Solves
-A project focused on creating technology-driven solutions with a women-centric perspective.
+A technology-driven project focused on creating meaningful solutions.
 
 ---
 
@@ -88,11 +71,15 @@ A project focused on creating technology-driven solutions with a women-centric p
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shrutika2707&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Shrutika2707&show_icons=true&title_color=8A78A6&icon_color=8A78A6&text_color=34313D&bg_color=FFF9F0&hide_border=true" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shrutika2707&layout=compact&theme=tokyonight&hide_border=true)
+<br>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Shrutika2707&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrutika2707&layout=compact&title_color=8A78A6&text_color=34313D&bg_color=FFF9F0&hide_border=true" alt="Top Languages" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=Shrutika2707&theme=default&background=FFF9F0&ring=8A78A6&fire=B8A6C9&currStreakLabel=8A78A6&sideLabels=34313D&dates=777777&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -101,18 +88,17 @@ A project focused on creating technology-driven solutions with a women-centric p
 ## 🎯 Currently Focusing On
 
 - Strengthening C++ and DSA fundamentals.
-- Improving Python programming.
+- Improving Python programming and logical thinking.
 - Learning Full Stack Web Development.
-- Exploring AI/ML.
+- Exploring AI/ML concepts.
 - Building practical projects and improving development skills.
 
 ---
 
 <div align="center">
 
-### ✨ "Great things are built one line of code at a time."
+### "Great things are built one line of code at a time."
 
-**Thanks for visiting my profile! 💙**
+**Thanks for visiting my profile! 🤍**
 
 </div>
-
