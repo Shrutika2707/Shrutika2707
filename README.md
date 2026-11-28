@@ -4,19 +4,20 @@
 
 <br>
 
-<div align="center">
 
-# Hi, I'm Shrutika Birkalwar 👋
+<div align="center">
 
 ### Computer Engineering Student | Aspiring Software Developer
 
 *Build • Learn • Grow*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8A7AAE?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
+[![GitHub followers](https://img.shields.io/github/followers/Shrutika2707?style=flat&label=Followers&color=B8A6C9)](https://github.com/Shrutika2707?tab=followers)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B8A6C9?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
 
 </div>
 
 ---
+
 <div align="center">
 
 # Hi 👋, I'm Shrutika Birkalwar
