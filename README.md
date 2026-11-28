@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <!-- Profile Banner -->
+  <!-- Existing Profile Banner -->
   <img src="./github-banner.png" width="100%" alt="Shrutika Birkalwar">
 
   <br><br>
@@ -42,12 +42,12 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Engineering student at PCCOE, Pune.
-- 🌐 Interested in Web Development and building useful applications.
-- 🐍 Exploring Python programming and its applications.
-- 💻 Practicing C++ and Data Structures & Algorithms.
-- 🧠 Passionate about logical thinking and problem-solving.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🎓 **Computer Engineering Student** at PCCOE, Pune.
+- 🌐 Interested in **Web Development** and building useful applications.
+- 🐍 Exploring **Python programming** and its applications.
+- 💻 Practicing **C++ and Data Structures & Algorithms**.
+- 🧠 Passionate about **logical thinking and problem-solving**.
+- 🤖 Exploring **Artificial Intelligence and Machine Learning**.
 - 🚀 Learning by building projects and experimenting with new technologies.
 
 ---
@@ -57,18 +57,18 @@
 ### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Python-14243A?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C++-14243A?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Python-14243A?style=for-the-badge&logo=python&logoColor=C5CDD8" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-14243A?style=for-the-badge&logo=cplusplus&logoColor=C5CDD8" alt="C++">
 </p>
 
 ### Web Development
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-526174?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-526174?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-526174?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Flask-526174?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/FastAPI-526174?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/HTML5-526174?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-526174?style=for-the-badge&logo=css3&logoColor=FFFFFF" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-526174?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Flask-526174?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask">
+  <img src="https://img.shields.io/badge/FastAPI-526174?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI">
 </p>
 
 ### Tools & Technologies
@@ -86,19 +86,19 @@
 
 ### 🌱 CarbonLens
 
-A carbon-footprint-focused project involving data analysis and visualization.
+A carbon-footprint-focused project involving **data analysis and visualization**.
 
 ### 🏢 ProcureEase 2.0
 
-A project focused on improving procurement-related workflows.
+A project focused on **improving procurement-related workflows**.
 
 ### ⏳ Where_Does_The_Day_Go
 
-A project focused on understanding daily time usage and helping users track how they spend their time.
+A project focused on understanding daily time usage and helping users **track how they spend their time**.
 
 ### 💜 She_Solves
 
-A project focused on creating technology-driven solutions with a women-centric perspective.
+A project focused on creating **technology-driven solutions** with a women-centric perspective.
 
 ---
 
@@ -106,7 +106,7 @@ A project focused on creating technology-driven solutions with a women-centric p
 
 <div align="center">
 
-  <!-- GitHub Stats -->
+  <!-- GitHub Statistics -->
   <img width="95%" src="https://github-readme-stats.vercel.app/api?username=Shrutika2707&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1B2A&title_color=C5CDD8&text_color=E0E6ED&icon_color=8FA9C7&border_radius=12" alt="GitHub Stats">
 
   <br><br>
@@ -123,11 +123,11 @@ A project focused on creating technology-driven solutions with a women-centric p
 
 ## 🎯 Currently Focusing On
 
-- Strengthening C++ and DSA fundamentals.
-- Improving Python programming.
-- Learning Full Stack Web Development.
-- Exploring AI/ML.
-- Building practical projects and improving development skills.
+- Strengthening **C++ and DSA fundamentals**.
+- Improving **Python programming**.
+- Learning **Full Stack Web Development**.
+- Exploring **Artificial Intelligence and Machine Learning**.
+- Building **practical projects** and improving development skills.
 
 ---
 
