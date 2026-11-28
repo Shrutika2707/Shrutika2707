@@ -20,20 +20,17 @@
 
 <div align="center">
 
-# Hi 👋, I'm Shrutika Birkalwar
+<div align="center">
 
-### Computer Engineering Student | Web Developer | Python & C++ Programmer
+[![GitHub followers](https://img.shields.io/github/followers/Shrutika2707?style=flat&label=Followers&color=B8A6C9)](https://github.com/Shrutika2707?tab=followers)
 
-**CODE. CREATE. INNOVATE.**
+[![GitHub stars](https://img.shields.io/github/stars/Shrutika2707?style=flat&label=Stars&color=B8A6C9)](https://github.com/Shrutika2707?tab=repositories)
 
-Building practical projects, strengthening problem-solving skills and exploring technologies that solve real-world problems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B8A6C9?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
 
-[![GitHub followers](https://img.shields.io/github/followers/Shrutika2707?label=Followers&style=for-the-badge&logo=github&color=0e75b6)](https://github.com/Shrutika2707?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/Shrutika2707?label=Stars&style=for-the-badge&logo=github&color=8A2BE2)](https://github.com/Shrutika2707?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
+</div>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Shrutika2707&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-
+---
 </div>
 
 ---
