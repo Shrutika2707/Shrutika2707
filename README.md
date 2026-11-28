@@ -1,4 +1,22 @@
+<div align="center">
+  <img src="./github-banner.png" width="100%" alt="Shrutika Birkalwar">
+</div>
 
+<br>
+
+<div align="center">
+
+# Hi, I'm Shrutika Birkalwar 👋
+
+### Computer Engineering Student | Aspiring Software Developer
+
+*Build • Learn • Grow*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8A7AAE?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b)
+
+</div>
+
+---
 <div align="center">
 
 # Hi 👋, I'm Shrutika Birkalwar
