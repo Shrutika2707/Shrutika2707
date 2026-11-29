@@ -33,3 +33,11 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Shrutika2707/Shrutika2707/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </div>
+
+---
+
+# 🚀 My Projects
+
+| Project | Description | Repository |
+|---|---|---|
+| OceanGuardian | AI-powered maritime surveillance system | [View Project](https://github.com/Shrutika2707/OceanGuardian) |
