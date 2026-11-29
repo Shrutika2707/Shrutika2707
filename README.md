@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="./assets/animated-banner.svg"
+       width="100%"
+       alt="Animated Navy Blue Profile Banner"/>
+</div>
+
+<br/>
 # 💫 About Me:
 👩‍💻 Computer Engineering Student | Aspiring Software Developer<br><br>🚀 I love exploring how technology works and turning creative ideas into meaningful digital solutions.<br><br>🧠 Exploring the world of Full Stack Development, Artificial Intelligence & Machine Learning.<br><br>💻 Building my foundation in Python, C++, Data Structures & Algorithms, and modern web technologies.<br><br>🔍 Passionate about experimenting with new technologies, solving real-world problems, and building projects beyond the classroom.<br><br>🛠️ From AI-powered applications to interactive web experiences, I enjoy bringing ideas to life through code.<br><br>🌱 Always learning, constantly building, and challenging myself to think beyond the ordinary.<br><br>🎯 My mission: Learn with curiosity, build with purpose, and create technology that makes an impact.<br>
 
