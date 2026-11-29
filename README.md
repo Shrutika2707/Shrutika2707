@@ -77,19 +77,18 @@
 
 <br/>
 
+
 <!-- ========================================= -->
 <!-- 5. MY PROJECTS -->
 <!-- ========================================= -->
 
 # 🚀 My Projects
 
-<div align="center">
-
-### 🌊 OceanGuardian
+## 🌊 OceanGuardian
 
 **AI-Powered Maritime Surveillance System**
 
-An intelligent maritime monitoring platform designed to detect vessels, identify suspicious activities and monitor activity around protected marine areas.
+An intelligent maritime monitoring platform designed to detect vessels, identify suspicious activities, and monitor activity around protected marine areas.
 
 **Tech Stack**
 
@@ -99,11 +98,11 @@ An intelligent maritime monitoring platform designed to detect vessels, identify
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat)
 
+**Project Type:** Team Project
+
 [![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shrutika2707/OceanGuardian)
 
-</div>
-
-<br/>
+---
 
 <!-- ========================================= -->
 <!-- 6. GITHUB STATS -->
