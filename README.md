@@ -1,140 +1,18 @@
+# 💫 About Me:
+👩‍💻 Computer Engineering Student | Aspiring Software Developer<br><br>🚀 I love exploring how technology works and turning creative ideas into meaningful digital solutions.<br><br>🧠 Exploring the world of Full Stack Development, Artificial Intelligence & Machine Learning.<br><br>💻 Building my foundation in Python, C++, Data Structures & Algorithms, and modern web technologies.<br><br>🔍 Passionate about experimenting with new technologies, solving real-world problems, and building projects beyond the classroom.<br><br>🛠️ From AI-powered applications to interactive web experiences, I enjoy bringing ideas to life through code.<br><br>🌱 Always learning, constantly building, and challenging myself to think beyond the ordinary.<br><br>🎯 My mission: Learn with curiosity, build with purpose, and create technology that makes an impact.<br>
 
-<div align="center">
 
-  <!-- Existing Profile Banner -->
-  <img src="./github-banner.png" width="100%" alt="Shrutika Birkalwar">
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shrutika-birkalwar-a2b72938b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shrutikabirkalwar@gmail.com) 
 
-  <br><br>
-
-  <h2>Hi 👋, I'm Shrutika Birkalwar</h2>
-
-  <h3>Computer Engineering Student | Web Developer | Python & C++ Programmer</h3>
-
-  <h3>CODE. CREATE. INNOVATE.</h3>
-
-  <p>
-    Building practical projects, strengthening problem-solving skills
-    and exploring technologies that solve real-world problems.
-  </p>
-
-  <br>
-
-  <!-- Profile Badges -->
-  <a href="https://github.com/Shrutika2707?tab=followers">
-    <img src="https://img.shields.io/github/followers/Shrutika2707?style=flat-square&label=GitHub%20Followers&color=14243A" alt="GitHub Followers">
-  </a>
-
-  <a href="https://github.com/Shrutika2707?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Shrutika2707?style=flat-square&label=GitHub%20Stars&color=526174" alt="GitHub Stars">
-  </a>
-
-  <a href="https://www.linkedin.com/in/shrutika-birkalwar-a2b72938b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-14243A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-
-  <br><br>
-
-  <img src="https://komarev.com/ghpvc/?username=Shrutika2707&label=Profile%20Views&color=526174&style=flat-square" alt="Profile Views">
-
-</div>
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Shrutika2707&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Shrutika2707&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shrutika2707&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Shrutika2707&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 👩‍💻 About Me
-
-- 🎓 **Computer Engineering Student** at PCCOE, Pune.
-- 🌐 Interested in **Web Development** and building useful applications.
-- 🐍 Exploring **Python programming** and its applications.
-- 💻 Practicing **C++ and Data Structures & Algorithms**.
-- 🧠 Passionate about **logical thinking and problem-solving**.
-- 🤖 Exploring **Artificial Intelligence and Machine Learning**.
-- 🚀 Learning by building projects and experimenting with new technologies.
-
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-14243A?style=for-the-badge&logo=python&logoColor=C5CDD8" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-14243A?style=for-the-badge&logo=cplusplus&logoColor=C5CDD8" alt="C++">
-</p>
-
-### Web Development
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-526174?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-526174?style=for-the-badge&logo=css3&logoColor=FFFFFF" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-526174?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Flask-526174?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask">
-  <img src="https://img.shields.io/badge/FastAPI-526174?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI">
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Git-C5CDD8?style=for-the-badge&logo=git&logoColor=14243A" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-C5CDD8?style=for-the-badge&logo=github&logoColor=14243A" alt="GitHub">
-  <img src="https://img.shields.io/badge/Streamlit-C5CDD8?style=for-the-badge&logo=streamlit&logoColor=14243A" alt="Streamlit">
-  <img src="https://img.shields.io/badge/OpenCV-C5CDD8?style=for-the-badge&logo=opencv&logoColor=14243A" alt="OpenCV">
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🌱 CarbonLens
-
-A carbon-footprint-focused project involving **data analysis and visualization**.
-
-### 🏢 ProcureEase 2.0
-
-A project focused on **improving procurement-related workflows**.
-
-### ⏳ Where_Does_The_Day_Go
-
-A project focused on understanding daily time usage and helping users **track how they spend their time**.
-
-### 💜 She_Solves
-
-A project focused on creating **technology-driven solutions** with a women-centric perspective.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <!-- GitHub Statistics -->
-  <img width="95%" src="https://github-readme-stats.vercel.app/api?username=Shrutika2707&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1B2A&title_color=C5CDD8&text_color=E0E6ED&icon_color=8FA9C7&border_radius=12" alt="GitHub Stats">
-
-  <br><br>
-
-  <!-- Top Languages -->
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrutika2707&layout=compact&langs_count=8&hide_border=true&bg_color=0D1B2A&title_color=C5CDD8&text_color=E0E6ED&border_radius=12" alt="Top Languages">
-
-  <!-- GitHub Streak -->
-  <img width="48%" src="https://streak-stats.demolab.com?user=Shrutika2707&hide_border=true&background=0D1B2A&ring=8FA9C7&fire=C5CDD8&currStreakLabel=C5CDD8&sideLabels=8FA9C7&dates=8A96A8&currStreakNum=FFFFFF&sideNums=FFFFFF&border_radius=12" alt="GitHub Streak">
-
-</div>
-
----
-
-## 🎯 Currently Focusing On
-
-- Strengthening **C++ and DSA fundamentals**.
-- Improving **Python programming**.
-- Learning **Full Stack Web Development**.
-- Exploring **Artificial Intelligence and Machine Learning**.
-- Building **practical projects** and improving development skills.
-
----
-
-<div align="center">
-
-### ✨ "Great things are built one line of code at a time."
-
-**Thanks for visiting my profile! 💙**
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
