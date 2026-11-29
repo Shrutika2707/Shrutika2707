@@ -62,59 +62,40 @@
 
 # 💻 Tech Stack
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 <br/>
 
 <!-- ========================================= -->
-<!-- 5. PROJECT SPOTLIGHT -->
-<!-- ========================================= -->
-
-# 🌟 Project Spotlight
-
-<div align="center">
-
-### 🚀 Coming Soon!
-
-I'm working towards building practical projects that combine creativity, problem-solving and technology.
-
-**My goal:** Build meaningful applications and share what I learn along the way.
-
-</div>
-
-<br/>
-
-<!-- ========================================= -->
-<!-- 6. MY PROJECTS -->
+<!-- 5. MY PROJECTS -->
 <!-- ========================================= -->
 
 # 🚀 My Projects
 
 <div align="center">
 
-📌 **Projects built by me will be featured here.**
+### 🌊 OceanGuardian
 
-Each project will include its description, technologies used, key features and repository link.
+**AI-Powered Maritime Surveillance System**
+
+An intelligent maritime monitoring platform designed to detect vessels, identify suspicious activities and monitor activity around protected marine areas.
+
+**Tech Stack**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat)
+
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shrutika2707/OceanGuardian)
 
 </div>
 
 <br/>
 
 <!-- ========================================= -->
-<!-- 7. GITHUB STATS -->
+<!-- 6. GITHUB STATS -->
 <!-- ========================================= -->
 
 # 📊 GitHub Stats
@@ -136,7 +117,7 @@ Each project will include its description, technologies used, key features and r
 <br/>
 
 <!-- ========================================= -->
-<!-- 8. CODING JOURNEY TRACKER -->
+<!-- 7. CODING JOURNEY TRACKER -->
 <!-- ========================================= -->
 
 # 🎯 My Coding Journey
@@ -157,7 +138,7 @@ Each project will include its description, technologies used, key features and r
 <br/>
 
 <!-- ========================================= -->
-<!-- 9. ACHIEVEMENTS -->
+<!-- 8. ACHIEVEMENTS -->
 <!-- ========================================= -->
 
 # 🏆 Achievements & Milestones
@@ -166,14 +147,14 @@ Each project will include its description, technologies used, key features and r
 
 🌟 **Every milestone starts with a learning step.**
 
-This section will showcase my verified certifications, hackathon participation, internships, workshops and project achievements as I earn them.
+This section will showcase my certifications, hackathon participation, internships, workshops and project achievements as I earn them.
 
 </div>
 
 <br/>
 
 <!-- ========================================= -->
-<!-- 10. CONTRIBUTION SNAKE -->
+<!-- 9. CONTRIBUTION SNAKE -->
 <!-- ========================================= -->
 
 # 🐍 Contribution Activity
@@ -188,7 +169,7 @@ This section will showcase my verified certifications, hackathon participation, 
 ---
 
 <!-- ========================================= -->
-<!-- 11. CONTACT -->
+<!-- 10. CONTACT -->
 <!-- ========================================= -->
 
 # 📬 Let's Connect!
