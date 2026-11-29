@@ -16,3 +16,11 @@
 [![](https://komarev.com/ghpvc/?username=Shrutika2707&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Shrutika2707/Shrutika2707/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</div>
