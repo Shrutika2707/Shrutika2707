@@ -62,7 +62,18 @@
 
 # 💻 Tech Stack
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 <br/>
 
@@ -117,44 +128,7 @@ An intelligent maritime monitoring platform designed to detect vessels, identify
 <br/>
 
 <!-- ========================================= -->
-<!-- 7. CODING JOURNEY TRACKER -->
-<!-- ========================================= -->
-
-# 🎯 My Coding Journey
-
-<div align="center">
-
-| Milestone | Status |
-|:---|:---|
-| Learning C++ & Python | 📚 Learning |
-| Practicing DSA | ⚡ In Progress |
-| Exploring Web Development | 🌱 Growing |
-| Exploring AI & Machine Learning | 🔍 Exploring |
-| Building Independent Projects | 🚀 Ongoing |
-| Preparing for Internships | 🎯 Working Towards |
-
-</div>
-
-<br/>
-
-<!-- ========================================= -->
-<!-- 8. ACHIEVEMENTS -->
-<!-- ========================================= -->
-
-# 🏆 Achievements & Milestones
-
-<div align="center">
-
-🌟 **Every milestone starts with a learning step.**
-
-This section will showcase my certifications, hackathon participation, internships, workshops and project achievements as I earn them.
-
-</div>
-
-<br/>
-
-<!-- ========================================= -->
-<!-- 9. CONTRIBUTION SNAKE -->
+<!-- 7. CONTRIBUTION SNAKE -->
 <!-- ========================================= -->
 
 # 🐍 Contribution Activity
@@ -169,7 +143,7 @@ This section will showcase my certifications, hackathon participation, internshi
 ---
 
 <!-- ========================================= -->
-<!-- 10. CONTACT -->
+<!-- 8. CONTACT -->
 <!-- ========================================= -->
 
 # 📬 Let's Connect!
