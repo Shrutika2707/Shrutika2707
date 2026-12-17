@@ -76,14 +76,16 @@
 
 <br/>
 <!-- ========================================= -->
+
 <!-- 5. LEETCODE STATISTICS -->
+
 <!-- ========================================= -->
 
-# 🧩 LeetCode Statistics
+🧩 LeetCode Statistics
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Shrutika_Birkalwar?theme=dark&font=Baloo+2&ext=heatmap)](https://leetcode.com/u/Shrutika_Birkalwar/)
+
 
 </div>
 
