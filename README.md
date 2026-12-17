@@ -75,17 +75,11 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 <br/>
-<!-- ========================================= -->
-
-<!-- 5. LEETCODE STATISTICS -->
-
-<!-- ========================================= -->
-
-🧩 LeetCode Statistics
+# 🧩 LeetCode Statistics
 
 <div align="center">
 
-
+![LeetCode Stats](https://leetcard.jacoblin.cool/Shrutika_Birkalwar)
 
 </div>
 
