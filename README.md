@@ -1,4 +1,3 @@
-
 <!-- ========================================= -->
 <!-- 1. ANIMATED NAVY BLUE BANNER -->
 <!-- ========================================= -->
@@ -77,35 +76,8 @@
 
 <br/>
 
-
 <!-- ========================================= -->
-<!-- 5. MY PROJECTS -->
-<!-- ========================================= -->
-
-# 🚀 My Projects
-
-## 🌊 OceanGuardian
-
-**AI-Powered Maritime Surveillance System**
-
-An intelligent maritime monitoring platform designed to detect vessels, identify suspicious activities, and monitor activity around protected marine areas.
-
-**Tech Stack**
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat)
-
-**Project Type:** Team Project
-
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shrutika2707/OceanGuardian)
-
----
-
-<!-- ========================================= -->
-<!-- 6. GITHUB STATS -->
+<!-- 5. GITHUB STATS -->
 <!-- ========================================= -->
 
 # 📊 GitHub Stats
@@ -127,7 +99,7 @@ An intelligent maritime monitoring platform designed to detect vessels, identify
 <br/>
 
 <!-- ========================================= -->
-<!-- 7. CONTRIBUTION SNAKE -->
+<!-- 6. CONTRIBUTION SNAKE -->
 <!-- ========================================= -->
 
 # 🐍 Contribution Activity
@@ -142,7 +114,7 @@ An intelligent maritime monitoring platform designed to detect vessels, identify
 ---
 
 <!-- ========================================= -->
-<!-- 8. CONTACT -->
+<!-- 7. CONTACT -->
 <!-- ========================================= -->
 
 # 📬 Let's Connect!
