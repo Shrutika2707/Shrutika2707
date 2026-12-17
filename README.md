@@ -79,7 +79,7 @@
 
 <div align="center">
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Shrutika_Birkalwar)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/shrutika_27?theme=dark&font=Baloo+2&cache=0)](https://leetcode.com/u/shrutika_27/)
 
 </div>
 
